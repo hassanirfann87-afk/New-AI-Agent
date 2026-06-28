@@ -1,0 +1,24 @@
+# Virtual Environment
+agent/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Reports
+reports/*.pdf
+reports/*.json
+
+# Temporary Files
+data/temp_resume.pdf
+
+# IDE
+.vscode/
+.idea/
